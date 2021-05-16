@@ -13,9 +13,6 @@ $mute [user] [ms] - Mute a user for a specific amount of time, you have to creat
 
 $removerole [user] [role] - Remove a role of a user.
 
-$setbotname [name] - Set a name for the bot.
-
-$setbotstatus [status] - Set bot status.
 
 # Games
 
@@ -30,19 +27,10 @@ http://www.lolking.net/
 
 # Info
 
-$adminhelp - Sends the help command for admins
-
-$gameshelp - Sends the help command for games
 
 $info - Info
 
 $help - Normal help command
-
-$infohelp - Sends this
-
-$musichelp - Sends the help command for music
-
-$randomstuffhelp - Sends the help command for random stuff
 
 $serverinfo - Sends the serverinfo
 
